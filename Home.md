@@ -45,11 +45,11 @@ md5sum and openssl are the only tools required.
 
 ## Hardware 
 ### mijia 1080p
-* Mainboard: [Mainboard with RX TX] (mainboard_rx_tx.jpg) thanks @ferdydek
+* Mainboard: [Mainboard with RX TX] (https://github.com/Filipowicz251/mijia-1080P-hacks/tree/master/images/mijia_1080p/mainboard_rx_tx.jpg) thanks @ferdydek
 * CPU: GM8136S http://www.grain-media.com/html/8136S_8135S.htm
 ### mijia 720p 360°
-* Mainboard frontside: [Mainboard with RX TX](Frontside_with_Sensor_and_IO_pins.jpg)
-* Mainboard backside: [Mainboard with RX TX](Backside_with_SoC.jpg) 
+* Mainboard frontside: [Mainboard with RX TX](https://github.com/Filipowicz251/mijia-1080P-hacks/tree/master/images/mijia_720p_360/Frontside_with_Sensor_and_IO_pins.jpg)
+* Mainboard backside: [Mainboard with RX TX](https://github.com/Filipowicz251/mijia-1080P-hacks/tree/master/images/mijia_720p_360/Backside_with_SoC.jpg) 
 * CPU: GM8135S http://www.grain-media.com/html/8136S_8135S.htm
 ## Software
 * SDK: "GM8136 SDK release v1.0.rar" 
