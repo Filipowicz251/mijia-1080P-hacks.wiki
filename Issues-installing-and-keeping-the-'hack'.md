@@ -16,7 +16,7 @@ Flash the firmware and use reset button to go through MiHome setup process.
 
 ...this way your WiFi settings are saved in `nvram` and will stay there until next time you use the reset button, these setting prevail through FW upgrades and hack. 
 	
-**Installing the tool:**
+## **Installing the tool:**
 Download zip from https://github.com/Filipowicz251/mijia-1080P-hacks/releases/latest/ and extract all to SD card. 
 On SD card edit the `midgard.ini` file and set `0` for these:
 ```
