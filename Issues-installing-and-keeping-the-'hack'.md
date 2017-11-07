@@ -5,13 +5,14 @@ Download https://github.com/Filipowicz251/mijia-1080P-hacks/releases/download/0.
 You will be flashing `3.3.6_0099` FW which really does work properly only with **china-mainland** server, I strongly suggest switching to this server for the time being. 
 Flash the firmware and use reset button to go through MiHome setup process. 
 
-  _3.3.6_0099 and Secure WiFi issue_:
+  ### _3.3.6_0099 and Secure WiFi issue_:
   If during setup of the camera (after you scanned the QR code) there is a timeout (usually at around 80%-89% of progress), you are being victim of a bug in Mi's fw. Its pretty easy to solve:
 
-- create WiFi access point on your phone or router without any authentication
-- connect your phone to that network and reset-setup camera again using this network 
-- go through the firmware update process still connected to this open WiFi.
-- reset the device to use your normal WiFi wile on newer firmware. 
+- create WiFi access point on your phone or router without any authentication (open WiFi),
+- connect your phone to that network and reset the camera again by pushing the reset button, 
+- go through the setup process using the open WiFi connect (in case the QR code does not work for you try Bluetooth option in the top right corner of the screen),
+- go through the firmware update process still connected to this open WiFi,
+- reset (pin in the reset hole) the device to use your normal WiFi wile on newer firmware. 
 - repeat the flash `tf_recovery.img` of 0099 firmware again. 	
 
 ...this way your WiFi settings are saved in `nvram` and will stay there until next time you use the reset button, these setting prevail through FW upgrades and hack. 
