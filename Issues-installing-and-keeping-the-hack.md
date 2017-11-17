@@ -34,20 +34,20 @@ Try to connect via SSH, again be patient, if it doesnt work give it a minute. On
 
 ## **Keeping the hack:**
 On ssh list the content of the SD card to make sure we can safely reboot the camera .
-From `ls -la /tmp/sd/` you should see the `ft` folder still there. if the folder is gone lets restore it from the copy we made earlier 
+From `ls -la /tmp/sd/` you should see the `ft` folder still there, but if the folder is gone lets restore it from the copy we made earlier 
 ```
 cp -R /tmp/sd/ft2 /tmp/sd/ft
 ```
-Wait one more minute and reboot the camera.
+Wait one minute and reboot the camera.
 After reboot (be patient) try the SSH first. If you have access then everything is good.
 
 ## **Upgrading:**
-MiHome app should see the camera and should show notification that there is a new FW update.
-Dont update yet, we want to make sure ssh access/tool is still accesible after reboot. Reboot and connect ssh again.
+MiHome app should see the camera and should show notification that there is a new Firmware update.
+Don't update yet, we want to make sure ssh access/tool is still accessible after reboot. Reboot and connect ssh again.
 
 I went through this process few times and each time the Mi behaves a bit different, but be patient.
-When you start the upgrade process via MiHome app the camera will start flashing orange light. There will be prograss % on the MiHome app but even if it fails or times out on the app, let the camera finish its process. If the light is blinking do not touch it. Let it be.
-This will take forever but will eventually complete the flash and reboot (you will hear the nightvision click again).
+When you start the upgrade process via MiHome app the camera will start flashing orange light. There will be progress % on the MiHome app but even if it fails or times out on the app, let the camera finish its process. If the light is blinking do not touch it. Let it be.
+This will take forever but will eventually complete the flash and reboot (you will hear the night vision click again).
 
 Now you can SSH to the camera again and change the settings in `midgard.ini` to fit your needs.
 
