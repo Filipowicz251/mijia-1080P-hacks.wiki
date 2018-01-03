@@ -15,5 +15,5 @@ You will see orange light flashing. Process will take few minutes, do not distur
 | Firmware | Link | Notes |
 | --- | --- | --- | 
 | 3.3.6_0099 | [MEGA](https://mega.nz/#!OQtESa7Z!UnErVQFNCKLBHWE9nihTayxbe5afgieofK7sDPUsCRA) \|  [MIUI](http://en.miui.com/forum.php?mod=attachment&aid=MTA0OTA2OHwyNzY0NWRmOXwxNTE0OTgzMzIxfDB8NTI1MzE4)| Has issues connecting to secure WiFi networks. Works with the Hack. | 
-| 3.3.10_0147 | [MEGA](https://mega.nz/#!jJ8jjATT!VCUUFFzvnIc4yuTLawEB-jSZTUyb0x5tmA-2VWsFCWY) | Should work with Hack, more tests needed. **Was removed from official Xiaomi servers**. |
+| 3.3.10_0147 | [MEGA](https://mega.nz/#!jJ8jjATT!VCUUFFzvnIc4yuTLawEB-jSZTUyb0x5tmA-2VWsFCWY) | Does not work with hack but more tests needed. **Was removed from official Xiaomi servers**. |
 | 3.3.10_0154 | [MEGA](https://mega.nz/#!jA9jRCLC!aIk1FkdWI8LTrcfv_p3xuXs9obulQVI3aqC2aKgmNjk) \| [Xiaomi](http://bbs.xiaomi.cn/attachment/download/aid/16136508/token/8f7bf088c4c1f10a3cb870ab4796db542d123313) | **UNTESTED!** |
